@@ -1,0 +1,113 @@
+/* TriviaGame Component Styles */
+.trivia-game {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Game Header */
+.trivia-game__header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.trivia-game__header h1 {
+  color: #1e293b;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.trivia-game__progress {
+  background: #f1f5f9;
+  color: #475569;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  display: inline-block;
+  font-size: 0.875rem;
+  border: 1px solid #e2e8f0;
+}
+
+/* Game Content */
+.trivia-game__content {
+  margin-bottom: 2rem;
+}
+
+/* Navigation Controls */
+.trivia-game__navigation {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.trivia-game__nav-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 140px;
+}
+
+.trivia-game__nav-button:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px -2px rgba(37, 99, 235, 0.3);
+}
+
+.trivia-game__nav-button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.trivia-game__nav-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Game Status */
+.trivia-game__status {
+  text-align: center;
+  min-height: 2rem;
+}
+
+.trivia-game__hint {
+  color: #64748b;
+  font-style: italic;
+  font-size: 0.875rem;
+  margin: 0;
+  padding: 0.5rem;
+  background: #f8fafc;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  display: inline-block;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .trivia-game__navigation {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .trivia-game__nav-button {
+    width: 200px;
+  }
+
+  .trivia-game__header h1 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .trivia-game__nav-button {
+    width: 100%;
+    min-width: auto;
+  }
+}
